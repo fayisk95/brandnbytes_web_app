@@ -1,0 +1,59 @@
+{
+  "name": "brandnbytes",
+  "tagline": "Innovative Software Solutions & Digital Excellence",
+  "mission": "To empower businesses with innovative technology solutions and compelling digital experiences that drive growth, efficiency, and competitive advantage in the digital marketplace.",
+  "vision": "To be the leading digital transformation partner that helps businesses worldwide thrive in the ever-evolving digital landscape through cutting-edge technology and creative excellence.",
+  "story": "Founded in 2018, brandnbytes emerged from a simple belief: every business deserves access to world-class technology solutions. What started as a small team of passionate developers and designers has grown into a comprehensive digital agency serving clients across various industries.",
+  "founded": "2018",
+  "timeline": [
+    {
+      "year": "2018",
+      "title": "Company Founded",
+      "description": "brandnbytes was established with a focus on custom software development and a commitment to delivering exceptional digital solutions."
+    },
+    {
+      "year": "2019",
+      "title": "First Major Client",
+      "description": "Successfully delivered our first enterprise-level e-commerce platform, setting the foundation for our reputation in complex software solutions."
+    },
+    {
+      "year": "2020",
+      "title": "Service Expansion",
+      "description": "Expanded our offerings to include comprehensive digital marketing and branding services, becoming a full-service digital agency."
+    },
+    {
+      "year": "2021",
+      "title": "Team Growth",
+      "description": "Doubled our team size and opened our first dedicated design studio, enhancing our creative capabilities and client service."
+    },
+    {
+      "year": "2022",
+      "title": "Product Launch",
+      "description": "Launched our first SaaS product, TaskFlow Pro, demonstrating our ability to create market-ready software solutions."
+    },
+    {
+      "year": "2023",
+      "title": "Industry Recognition",
+      "description": "Received multiple industry awards for excellence in web design and digital marketing, establishing ourselves as industry leaders."
+    },
+    {
+      "year": "2024",
+      "title": "Global Expansion",
+      "description": "Expanded our client base internationally and launched our AI-powered inventory management solution, Inventory Master."
+    },
+    {
+      "year": "2025",
+      "title": "Innovation Hub",
+      "description": "Established our innovation lab focusing on emerging technologies like AI, blockchain, and IoT solutions for our clients."
+    }
+  ],
+  "contact": {
+    "phone": "+1 (555) 123-4567",
+    "email": "info@brandnbytes.com",
+    "address": "123 Tech Street, Digital City, DC 12345",
+    "coordinates": {
+      "lat": 40.7128,
+      "lng": -74.0060
+    }
+  }
+}

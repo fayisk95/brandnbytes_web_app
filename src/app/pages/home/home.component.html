@@ -1,0 +1,114 @@
+<div class="home">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">{{ companyInfo?.tagline || 'Innovative Software Solutions & Digital Excellence'
+                    }}</h1>
+
+                <p class="hero-description">
+                    We craft cutting-edge software solutions and compelling digital experiences that drive business
+                    growth and innovation.
+                </p>
+                <div class="hero-buttons">
+                    <app-button variant="primary" routerLink="/contact">Get Started</app-button>
+                    <app-button variant="outline" routerLink="/services">Our Services</app-button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="code-snippet">
+                        <!-- <div class="code-line"><span class="keyword">function</span> <span
+                                class="function">innovate</span>() {</div>
+                        <div class="code-line"> <span class="keyword">return</span> <span class="string">'amazing
+                                software'</span>;</div>
+                        <div class="code-line">}</div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos Section -->
+    <section class="clients">
+        <div class="container">
+            <p class="clients-subtitle">Trusted by leading companies worldwide</p>
+            <div class="client-logos">
+                <div class="client-logo">TechCorp</div>
+                <div class="client-logo">InnovateLab</div>
+                <div class="client-logo">DigitalFlow</div>
+                <div class="client-logo">FutureSoft</div>
+                <div class="client-logo">NextGen</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Highlight -->
+    <section class="services-highlight">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Comprehensive solutions for your digital transformation journey</p>
+            </div>
+            <div class="services-grid">
+                <app-card *ngFor="let service of services?.slice(0, 3)" [title]="service.title" [icon]="service.icon"
+                    [hoverable]="true">
+                    <p class="service-description">{{ service.description }}</p>
+                    <ul class="service-features">
+                        <li *ngFor="let feature of service.features">{{ feature }}</li>
+                    </ul>
+                </app-card>
+            </div>
+            <div class="section-cta">
+                <app-button variant="primary" routerLink="/services">View All Services</app-button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Highlight -->
+    <section class="products-highlight" *ngIf="products?.length">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Products</h2>
+                <p class="section-subtitle">Innovative solutions built to solve real-world problems</p>
+            </div>
+            <div class="products-grid">
+                <app-card *ngFor="let product of products?.slice(0, 2)" [title]="product.name" [hoverable]="true">
+                    <img [src]="product.image" [alt]="product.name" class="product-image">
+                    <p class="product-description"></p>
+                    <div class="product-actions">
+                        <app-button variant="outline" routerLink="/products">Learn More</app-button>
+                    </div>
+                </app-card>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Don't just take our word for it</p>
+            </div>
+            <div class="testimonials-grid">
+                <app-testimonial-card *ngFor="let testimonial of testimonials?.slice(0, 3)" [testimonial]="testimonial">
+                </app-testimonial-card>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Business?</h2>
+                <p class="cta-description">Let's discuss how we can help you achieve your digital goals</p>
+                <div class="cta-buttons">
+                    <app-button variant="primary" routerLink="/contact">Start Your Project</app-button>
+                    <app-button variant="secondary" routerLink="/about">Learn About Us</app-button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

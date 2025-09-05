@@ -1,0 +1,32 @@
+[
+  {
+    "id": "taskflow-pro",
+    "name": "TaskFlow Pro",
+    "description": "A comprehensive project management and team collaboration platform designed for modern businesses. Streamline your workflow, track progress, and boost team productivity with our intuitive interface and powerful features.",
+    "image": "https://images.pexels.com/photos/3184431/pexels-photo-3184431.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "features": [
+      "Advanced project planning and scheduling",
+      "Real-time team collaboration tools",
+      "Customizable workflows and automation",
+      "Comprehensive reporting and analytics",
+      "Integration with popular business tools",
+      "Mobile apps for iOS and Android"
+    ],
+    "learnMoreUrl": "https://example.com/taskflow-pro"
+  },
+  {
+    "id": "inventory-master",
+    "name": "Inventory Master",
+    "description": "Smart inventory management system that helps businesses optimize stock levels, reduce costs, and improve operational efficiency. Features AI-powered demand forecasting and automated reordering.",
+    "image": "https://images.pexels.com/photos/3184632/pexels-photo-3184632.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "features": [
+      "Real-time inventory tracking",
+      "AI-powered demand forecasting",
+      "Automated purchase order generation",
+      "Multi-location warehouse management",
+      "Barcode and QR code scanning",
+      "Advanced reporting and analytics"
+    ],
+    "learnMoreUrl": "https://example.com/inventory-master"
+  }
+]

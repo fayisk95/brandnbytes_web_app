@@ -1,0 +1,44 @@
+[
+  {
+    "id": "founder-ceo",
+    "name": "Alex Thompson",
+    "position": "Founder & CEO",
+    "bio": "Visionary leader with 15+ years of experience in software development and digital transformation. Alex founded brandnbytes with a mission to help businesses thrive in the digital age.",
+    "avatar": "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+    "social": {
+      "linkedin": "https://linkedin.com/in/alexthompson",
+      "twitter": "https://twitter.com/alexthompson"
+    }
+  },
+  {
+    "id": "cto",
+    "name": "Maria Garcia",
+    "position": "Chief Technology Officer",
+    "bio": "Technology expert with deep expertise in cloud architecture, AI, and modern development frameworks. Maria leads our technical strategy and ensures we deliver cutting-edge solutions.",
+    "avatar": "https://images.pexels.com/photos/3727464/pexels-photo-3727464.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+    "social": {
+      "linkedin": "https://linkedin.com/in/mariagarcia"
+    }
+  },
+  {
+    "id": "head-design",
+    "name": "James Wilson",
+    "position": "Head of Design",
+    "bio": "Creative director with a passion for user-centered design and brand storytelling. James brings years of experience from leading design agencies to every project.",
+    "avatar": "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+    "social": {
+      "linkedin": "https://linkedin.com/in/jameswilson",
+      "twitter": "https://twitter.com/jameswilson"
+    }
+  },
+  {
+    "id": "marketing-director",
+    "name": "Lisa Park",
+    "position": "Marketing Director",
+    "bio": "Digital marketing strategist with proven success in driving growth through innovative campaigns. Lisa helps our clients build strong online presence and reach their target audiences effectively.",
+    "avatar": "https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+    "social": {
+      "linkedin": "https://linkedin.com/in/lisapark"
+    }
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "custom-software",
+    "title": "Custom Software Development",
+    "description": "We build tailor-made software solutions that perfectly align with your business objectives. From web applications to mobile apps and enterprise systems, our development team creates scalable, secure, and user-friendly solutions.",
+    "icon": "💻",
+    "features": [
+      "Full-stack web application development",
+      "Mobile app development (iOS & Android)",
+      "API development and integration",
+      "Database design and optimization",
+      "Cloud deployment and DevOps",
+      "Ongoing maintenance and support"
+    ],
+    "caseStudies": [
+      {
+        "title": "E-commerce Platform for RetailTech Corp",
+        "description": "Built a comprehensive e-commerce platform with inventory management, payment processing, and analytics dashboard.",
+        "results": "300% increase in online sales and 50% reduction in operational costs"
+      }
+    ]
+  },
+  {
+    "id": "web-design",
+    "title": "Web Design & Development",
+    "description": "Creating stunning, responsive websites that captivate your audience and drive conversions. We focus on user experience, modern design principles, and performance optimization.",
+    "icon": "🎨",
+    "features": [
+      "Responsive web design",
+      "User experience (UX) design",
+      "User interface (UI) design",
+      "Website performance optimization",
+      "Search engine optimization (SEO)",
+      "Content management systems"
+    ],
+    "caseStudies": [
+      {
+        "title": "Corporate Website Redesign for TechFlow Inc",
+        "description": "Complete website redesign with modern UI/UX, improved performance, and mobile optimization.",
+        "results": "75% increase in user engagement and 40% improvement in conversion rates"
+      }
+    ]
+  },
+  {
+    "id": "digital-marketing",
+    "title": "Digital Marketing",
+    "description": "Comprehensive digital marketing strategies that boost your online presence, engage your target audience, and drive measurable business growth through various digital channels.",
+    "icon": "📈",
+    "features": [
+      "Search engine optimization (SEO)",
+      "Pay-per-click (PPC) advertising",
+      "Social media marketing",
+      "Content marketing strategy",
+      "Email marketing campaigns",
+      "Analytics and performance tracking"
+    ],
+    "caseStudies": [
+      {
+        "title": "Digital Campaign for StartupXYZ",
+        "description": "Implemented comprehensive SEO and PPC strategy with content marketing and social media engagement.",
+        "results": "200% increase in organic traffic and 150% boost in lead generation"
+      }
+    ]
+  },
+  {
+    "id": "logo-design",
+    "title": "Logo Design & Branding",
+    "description": "Professional logo design and comprehensive branding solutions that establish a strong visual identity for your business and help you stand out in the competitive marketplace.",
+    "icon": "🎯",
+    "features": [
+      "Custom logo design",
+      "Brand identity development",
+      "Color palette creation",
+      "Typography selection",
+      "Brand guidelines documentation",
+      "Marketing collateral design"
+    ],
+    "caseStudies": [
+      {
+        "title": "Complete Brand Identity for GreenTech Solutions",
+        "description": "Created a modern, eco-friendly brand identity including logo, color scheme, and comprehensive brand guidelines.",
+        "results": "Enhanced brand recognition by 80% and improved customer trust metrics"
+      }
+    ]
+  },
+  {
+    "id": "branding-services",
+    "title": "Comprehensive Branding Services",
+    "description": "End-to-end branding solutions that create cohesive brand experiences across all touchpoints. We help businesses develop authentic brand narratives that resonate with their target audience.",
+    "icon": "🚀",
+    "features": [
+      "Brand strategy development",
+      "Market research and analysis",
+      "Brand positioning and messaging",
+      "Visual identity systems",
+      "Brand experience design",
+      "Brand implementation and rollout"
+    ],
+    "caseStudies": [
+      {
+        "title": "Brand Transformation for HealthCare Plus",
+        "description": "Complete brand overhaul including strategy, visual identity, and digital presence for a healthcare organization.",
+        "results": "45% increase in patient trust scores and 60% improvement in brand recall"
+      }
+    ]
+  }
+]

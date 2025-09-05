@@ -1,0 +1,27 @@
+{
+  "home": {
+    "title": "brandnbytes - Innovative Software Solutions & Digital Excellence",
+    "description": "Leading software development and digital agency. We create custom software solutions, stunning websites, and comprehensive digital marketing strategies that drive business growth.",
+    "keywords": "software development, web design, digital marketing, custom software, branding, mobile apps, e-commerce, SEO"
+  },
+  "services": {
+    "title": "Our Services - Custom Software & Digital Solutions | brandnbytes",
+    "description": "Comprehensive digital services including custom software development, web design, digital marketing, branding, and logo design. Transform your business with our expert solutions.",
+    "keywords": "custom software development, web design, digital marketing, branding services, logo design, mobile app development, SEO services"
+  },
+  "products": {
+    "title": "Our Products - Innovative Software Solutions | brandnbytes",
+    "description": "Discover our innovative software products including TaskFlow Pro and Inventory Master. Built to solve real-world business challenges and drive operational efficiency.",
+    "keywords": "software products, TaskFlow Pro, Inventory Master, project management, inventory management, business software, SaaS solutions"
+  },
+  "about": {
+    "title": "About brandnbytes - Your Digital Transformation Partner",
+    "description": "Learn about brandnbytes, our mission, vision, and the talented team behind innovative software solutions and digital excellence. Founded in 2018, serving clients worldwide.",
+    "keywords": "about brandnbytes, software company, digital agency, company history, team members, mission vision"
+  },
+  "contact": {
+    "title": "Contact brandnbytes - Get Started with Your Digital Project",
+    "description": "Ready to start your digital transformation? Contact brandnbytes today. Get in touch for custom software development, web design, digital marketing, and branding services.",
+    "keywords": "contact brandnbytes, get quote, start project, software development inquiry, web design consultation, digital marketing services"
+  }
+}
