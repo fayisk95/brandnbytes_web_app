@@ -69,6 +69,23 @@ import { RouterModule } from '@angular/router';
       transform: translateY(-2px);
     }
 
+    /* Special styling for secondary buttons on dark backgrounds */
+    .cta .btn-secondary,
+    .footer .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(10px);
+    }
+
+    .cta .btn-secondary:hover:not(:disabled),
+    .footer .btn-secondary:hover:not(:disabled) {
+      background: white;
+      color: #004C97;
+      border-color: white;
+      transform: translateY(-2px);
+    }
+
     .btn-outline {
       background: transparent;
       color: #42A5F5;

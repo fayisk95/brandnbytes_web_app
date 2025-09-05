@@ -61,7 +61,7 @@ import { Testimonial } from '../../services/data.service';
     .testimonial-message {
       font-size: 1.1rem;
       line-height: 1.6;
-      color: #6E6E6E;
+      color: #333333;
       font-style: italic;
       margin-bottom: 1rem;
     }
